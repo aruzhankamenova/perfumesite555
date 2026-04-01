@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Aurelia Perfume</title>
+<link rel="icon" type="image/x-icon" href="imagesproject/poison.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+<link rel="stylesheet" href="perfumestore.css"> 
+</head>
+<body>
+<!-- Links (sit on top) -->
+<div class="w3-top">
+  <div class="w3-row w3-padding w3-black">
+    <div class="w3-col s3">
+      <a href="#home" class="w3-button w3-block w3-black">HOME</a>
+    </div>
+    <div class="w3-col s3">
+      <a href="#about" class="w3-button w3-block w3-black">ABOUT</a>
+    </div>
+    <div class="w3-col s3">
+      <a href="#menu" class="w3-button w3-block w3-black">CATALOGUE</a>
+    </div>
+    <div class="w3-col s3">
+      <a href="#where" class="w3-button w3-block w3-black">ADDRESS</a>
+    </div>
+  </div>
+</div>
+<!-- Header with image -->
+<header class="bgimg w3-display-container w3-grayscale-min" id="home">
+  <div class="w3-display-middle w3-center">
+    <span class="w3-text-white brand-title" style="font-size: 90px;"><em>Aurelia Perfumes</em></span>
+    <p class="slogan"><strong>Find your signature scent</strong><br>We work everyday from 10am to 5pm</p>
+    <a href="#menu" class="btn">Shop Now</a>
+    <br>
+    <button id="themeToggle">Switch Theme</button> 
+  </div>
+</header>
+
+<!-- Add a background color and large text to the whole page -->
+<div class="w3-sand w3-grayscale w3-large">
+
+<!-- About Container -->
+<div class="w3-container" id="about">
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-64"><span class="w3-tag w3-wide" style="font-family: 'Times New Roman', Times, serif;">ABOUT THE STORE</span></h5>
+    <p id="aru">Aurelia Perfumes is a boutique fragrance store founded in 2025 by local entrepreneur Aruzhan Kamenova, who aimed to introduce a curated selection of niche and luxury scents to the city. Inspired by her travels across Europe and the Middle East, she designed the store as an elegant space where customers could explore unique perfumes from both international and independent brands. 
+      Since its opening, Aurelia Perfumes has built a reputation for personalized consultations and a refined shopping experience.</p>
+    <p id="aru">Over the years, the store has expanded its collection to include exclusive releases and handcrafted fragrances, attracting perfume enthusiasts and casual shoppers alike. In addition to retail sales, Aurelia Perfumes regularly hosts scent workshops and special events to educate customers about fragrance composition and selection. 
+      Through its focus on quality and customer service, the boutique has become a well-known destination for those seeking distinctive and memorable perfumes.</p>
+    <div class="w3-panel w3-leftbar w3-light-grey">
+      <p><i>“Fragrance is a quiet signature — wear it with intention, never in excess, never without meaning.” Fresh is the new elegance.</i></p>
+      <p>Founder, Perfumer and Creative Director: Aruzhan Kamenova</p>
+    </div>
+    <img src="imagesproject/pic2.jpg" style="width:100%;max-width:1000px" class="w3-margin-top">
+    <ul class="abcd">
+      <li><strong>Opening hours:</strong> everyday from 10am to 6pm</li>
+      <li><strong>Address:</strong> Turan Avenue, 50</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Menu Container -->
+<div class="w3-container" id="menu">
+  <div class="w3-content" style="max-width:700px">
+ 
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide" style="font-family: 'Times New Roman', Times, serif;">THE CATALOGUE</span></h5>
+  
+    <div class="w3-row w3-center w3-card w3-padding" style="background-color: white;">
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Eat');" id="myLink">
+        <div class="w3-col s6 tablink" style="background-color: white;">Day Scents</div>
+      </a>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Drinks');">
+        <div class="w3-col s6 tablink" style="background-color: white;">Evening Scents</div>
+      </a>
+    </div>
+
+    <div id="Eat" class="w3-container menu w3-padding-48 w3-card" style="background-color: white;">
+      <h5>Chanel Chance Eau Tendre</h5>
+      <p class="w3-text-grey">Top notes of Grapefruit and Quince, Heart notes of Jasmine, and Base notes of White Musk. $150 </p><br>
+    
+      <h5 class="diorblooming" style="background-color: white;">Dior Miss Dior Blooming Bouquet</h5>
+      <p class="w3-text-grey" style="background-color: white;">Top notes of Sicilian Mandarin, Heart notes of Peony and Rose, Base notes of White Musk. $175</p><br>
+    
+      <h5>Dolce & Gabbana Light Blue</h5>
+      <p class="w3-text-grey">Top notes of Lemon and Apple, Heart notes of Jasmine and Bamboo, Base notes of Cedarwood and Musk. $125</p><br>
+    
+      <h5>Marc Jacobs Daisy</h5>
+      <p class="w3-text-grey">Top notes of Strawberry and Violet leaf, Heart notes of Jasmine and Gardenia, Base notes of Musk and Vanilla. $100</p><br>
+    
+      <h5>Jo Malone Peony & Blush Suede</h5>
+      <p class="w3-text-grey">Top notes of Red Apple, Heart notes of Peony, Base notes of Suede. $200</p>
+    </div>
+
+    <div id="Drinks" class="w3-container menu w3-padding-48 w3-card" style="background-color: white;">
+      <h5>Yves Saint Laurent Black Opium</h5>
+      <p class="w3-text-grey">Top notes of Coffee and Pink Pepper, Heart notes of Jasmine and Orange Blossom, Base notes of Vanilla and Patchouli. $130</p><br>
+      <h5 class="cocochanel" style="background-color: white;">Chanel Coco Mademoiselle</h5>
+      <p class="w3-text-grey" style="background-color: white;">Top notes of Orange and Bergamot, Heart notes of Rose and Jasmine, Base notes of Patchouli and Vanilla. $150</p><br>
+    
+      <h5>Dior Hypnotic Poison</h5>
+      <p class="w3-text-grey">Top notes of Almond, Heart notes Jasmine, Base notes of Vanilla and Musk. $175</p><br>
+    
+      <h5>Tom Ford Black Orchid</h5>
+      <p class="w3-text-grey">Top Notes of Black Truffle and Ylang-Ylnag, Heart notes of Black Orchid, Base notes of Patchouli and Vanilla. $200</p><br>
+    
+      <h5>Baccarat Rouge 540</h5>
+      <p class="w3-text-grey">Top notes of Saffron, Heart notes of Jasmine, Base notes of Amberwood and Cedar. $300</p>
+    </div>  
+    <img src="imagesproject/pic3.png" style="width:100%;max-width:1000px;margin-top:25px;">
+  </div>
+  <div>
+  
+  <div class="lolol">
+  <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide" style="font-family: 'Times New Roman', Times, serif;">SCENT LONGEVITY INFO</span></h5>
+  </div>
+   <div class="longevity-table-container">
+  <table class="longevity-table">
+    <tr>
+      <th>Perfume</th>
+      <th>Longevity</th>
+    </tr>
+    <tr>
+      <td>Chanel Chance Eau Tendre</td>
+      <td>6–8 hours</td>
+    </tr>
+    <tr>
+      <td>Dior Miss Dior Blooming Bouquet</td>
+      <td>5–7 hours</td>
+    </tr>
+    <tr>
+      <td>Dolce & Gabbana Light Blue</td>
+      <td>4–6 hours</td>
+    </tr>
+    <tr>
+      <td>Marc Jacobs Daisy</td>
+      <td>5–6 hours</td>
+    </tr>
+    <tr>
+    <td>Baccarat Rouge 540</td>
+    <td>8+ hours</td>
+    </tr>
+    <tr>
+      <td>YSL Black Opium</td>
+      <td>8+ hours</td>
+    </tr>
+  </table>
+</div>
+  </div>
+<!-- Personal favourites -->
+ <section class="favorites-section">
+  <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide" style="font-family: 'Times New Roman', Times, serif;">FOUNDER'S FAVOURITES</span></h5>
+
+  <div class="favorites-container">
+    <div class="perfume-card">
+      <img src="imagesproject/chanel.jpg" alt="Chanel">
+      <h3>Chanel Chance</h3>
+      <p>For celebrations</p>
+    </div>
+    
+    <div class="perfume-card">
+      <img src="imagesproject/poison.jpg" alt="Poison">
+      <h3>Dior Hypnotic Poison</h3>
+      <p>For elegant evenings</p>
+    </div>
+   
+    <div class="perfume-card">
+      <img src="imagesproject/daisy.jpg" alt="Daisy">
+      <h3>Marc Jacobs Daisy</h3>
+      <p>For everyday wear</p>
+    </div>
+    
+    <div class="perfume-card">
+      <img src="imagesproject/ysl.jpg" alt="YSL">
+      <h3>YSL Black Opium</h3>
+      <p>For <b>bold</b> moments</p>
+    
+    </div>
+  </div>
+
+</section>
+
+<!-- Contact/Area Container -->
+<div class="w3-container" id="where" style="padding-bottom:32px;">
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide" style="font-family: 'Times New Roman', Times, serif;">WHERE TO FIND US</span></h5>
+    <p id="uniquep">Find us at Turan Avenue, 50, in Astana city</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2505.1245271671773!2d71.396074676799!3d51.10616257172483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x424585cbc558b9c7%3A0x810570d23b61bf93!2sTuran%20Ave%2050%2C%20Astana%20020000!5e0!3m2!1sen!2skz!4v1770811962014!5m2!1sen!2skz"
+     width="700px" height="450px" style="border:0;" 
+     allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    <hr>
+<!-- QUIZ -->
+<section id="quizSection">
+  <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide" style="font-family: 'Times New Roman', Times, serif;">TAKE THE QUIZ AND GET A DISCOUNT!</span></h5>
+    <form id="quizForm">
+        <p class="questionquiz">1. Which scent is founder's favourite for everyday?</p>
+        <select id="q1">
+            <option value="0">Marc Jacobs Daisy</option>
+            <option value="1">Dior Hypnotic Poison</option>
+            <option value="2">YSL Black Opium</option>
+        </select>
+        <p class="questionquiz">2. At what time our store opens? </p>
+        <select id="q2" style="background-color: white;">
+            <option value="0">9 am</option>
+            <option value="1">10 am</option>
+            <option value="2">11 am</option>
+        </select>
+        <p class="questionquiz">3. What kind of perfume legendary Coco Mademoiselle is?</p>
+        <select id="q3">
+            <option value="0">Evening</option>
+            <option value="1">Day</option>
+            <option value="2">Both</option>
+        </select>
+
+        <br><br>
+        <button type="button" id="submitQuiz">Submit Quiz</button>
+    </form>
+    <p id="result"></p>
+</section> <hr>
+ 
+<!-- discount calculator -->
+ <section class="calculator">
+<h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide" style="font-family: 'Times New Roman', Times, serif;">CALCULATE YOUR FINAL PRICE!</span></h5>
+  <input type="number" id="priceInput" placeholder="Enter price">
+    <button id="calculateBtn" type="button">Calculate Discount</button>
+    <p id="finalPrice"></p>
+    <hr>
+
+    <p class="helper">STILL DON'T KNOW WHAT TO GET?</p>
+<button onclick="perfumeHelper()" style="background-color: white;">Suggest Perfume</button>
+<ul id="helperList"></ul>
+<hr>
+ </section>
+
+    <p class="fyip"><span class="w3-tag">FYI!</span> We provide full-service fragrance styling for events of any size. Whether it’s an intimate gathering or a large celebration, we tailor our scent selections to match your vision. 
+      Our goal is to create an experience that delights both the senses and the atmosphere, combining elegance, quality, and unforgettable impressions.</p>
+    <p class="fyip"><strong>Send us a message</strong> for a personalized recommendation:</p>
+    <form action="/action_page.php" target="_blank">
+      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Name" required name="Name"></p>
+      <p><input class="w3-input w3-padding-16 w3-border" type="number" placeholder="How many fragrances" required name="People"></p>
+      <p><input class="w3-input w3-padding-16 w3-border" type="tel" placeholder="Phone number" required name="number" ></p>
+      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Message \ Special requirements" required name="Message"></p>
+      <p><button class="w3-button w3-black" type="submit">SEND MESSAGE</button></p>
+    </form>
+  </div>
+</div>
+
+<!-- End page content -->
+</div>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <p>Explore more fragrances on our <a href="https://www.fragrantica.com/" target="_blank">extended catalogue website</a></p>
+</footer>
+
+<script>
+// Tabbed Menu
+function openMenu(evt, menuName) {
+  var i, x, tablinks;
+  x = document.getElementsByClassName("menu");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < x.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" w3-dark-grey", "");
+  }
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.firstElementChild.className += " w3-dark-grey";
+}
+document.getElementById("myLink").click();
+</script>
+
+<script src="perfumestore.js"></script>
+</body>
+</html>

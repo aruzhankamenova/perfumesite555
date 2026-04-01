@@ -1,0 +1,225 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family:'Times New Roman', Times, serif;
+  height: 100%;
+}
+body.dark {
+  background-color: #3b1324 !important;
+}
+body.dark .lolol {
+  background-color: #3b1324 !important;
+}
+body.dark td {
+  color: #ffffff !important;
+  background-color: #3b1324 !important;
+}
+body.dark th {
+  background-color: #3b1324;
+  color: #ffffff;
+}
+body.dark .abcd, 
+body.dark #uniquep {
+  color: #ffffff;
+}
+body.dark h5 {
+  color: #ffffff !important;
+}
+body.dark .fyip {
+  color: #ffffff !important;
+}
+body.dark .questionquiz {
+  color: #ffffff !important;
+  background-color: #3b1324 !important;
+}
+body.dark #finalPrice {
+  color: white;
+}
+body.dark .helper {
+  color: white;
+}
+body.dark .w3-white, 
+body.dark .w3-container, 
+body.dark .w3-text-grey,
+body.dark .longevity-table-container, 
+body.dark .longevity-table, 
+body.dark .abcd, 
+body.dark .diorblooming,
+body.dark .cocochanel,
+body.dark .calculator,
+body.dark .longevity-table-container,
+body.dark .helper {
+  background-color: #3b1324 !important;
+}
+body.dark #result {
+  color: #ffffff !important;
+}
+
+
+div :nth-of-type(2) {
+  background-color: #e8a0bf;
+}
+div {
+  font-family: 'Times New Roman', Times, serif;
+}
+div:nth-of-type(3) {
+  background-color: #e8a0bf ;
+}
+.bgimg {
+  background-position: center;
+  background-size: cover;
+  background-image:  url("imagesproject/newbg.avif");
+  min-height: 75%;
+}
+.menu {
+  display: none;
+}
+
+#uniquep {
+  text-align: center;
+}
+.brand-title {
+    color: black !important;
+    text-align: center;
+}
+#about {
+  background-color: #e8a0bf;
+}
+/* header styling*/
+header {
+  height: 750px;
+  display:block;
+}
+.slogan {
+  font-size: 20px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+.btn {
+  padding: 12px 30px;
+  background-color: #e8a0bf;
+  color: black;
+  text-decoration: dotted;
+  font-weight: bold;
+  transition: 0.3s ease;
+  border-radius: 30px;
+}
+.btn:hover {
+  background-color: whitesmoke;
+  transform: scale(1.05);
+}
+/* for styling paragraphs in about section */
+#aru {
+  background-color: black;
+  color: white;
+  font-size: 20px;
+}
+
+/* Longevity table styling*/
+.longevity-table-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 40px 0;
+}
+.longevity-table {
+    width: 50%;
+    border-collapse: collapse;
+    font-family: "Times New Roman", serif;
+    background-color: transparent;
+}
+.longevity-table th,
+.longevity-table td {
+    padding: 18px 10px;
+    text-align: left;
+    border-bottom: 1px solid black;
+}
+.longevity-table th {
+    font-weight: bold;
+}
+
+/* Footer Styling */
+.site-footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    font-family: "Times New Roman", serif;
+    margin-top: 60px;
+}
+.site-footer a {
+    color: #e8a0bf;   
+    text-decoration: none;
+    border-bottom: 1px solid #f5d0dc;
+    padding-bottom: 2px;
+}
+.site-footer a:hover {
+    color: white;
+    border-bottom: 1px solid white;
+}
+
+/*Personal favs styling*/
+.favorites-section {
+    text-align: center;
+    margin: 60px auto;
+}
+.favorites-title {
+    font-family: "Times New Roman", serif;
+    margin-bottom: 30px;
+}
+.favorites-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.perfume-card {
+    width: 20%;
+    background: #ffffff !important;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.perfume-card img {
+    width: 100%;
+    border-radius: 8px;
+    height: 260px;
+    object-fit: cover;
+}
+/*zvezdochki*/
+.w3-tag::before {
+content: "✭";
+}
+.w3-tag::after {
+  content: "✭";
+}
+@media (max-width: 600px) {
+    .perfume-card {
+        width: 80%;
+    }
+}
+iframe {
+  display: block;
+  margin: 0 auto;
+}
+#themeToggle {
+  padding: 5px 10px;
+  margin-top: 15px;
+  background-color: #e8a0bf;
+  color: black;
+  text-decoration: dotted;
+  font-weight: bold;
+  transition: 0.3s ease;
+   border-radius: 30px;
+}
+
